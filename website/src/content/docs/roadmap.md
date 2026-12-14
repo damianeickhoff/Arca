@@ -47,13 +47,11 @@ tableOfContents: false
 <div class="rm not-content">
 
 <div class="rm-shipped">
-  <span class="rm-shipped__chip">Just shipped · 1.9.0</span>
+  <span class="rm-shipped__chip">Just shipped · 1.9.1</span>
   <ul class="rm-shipped__items">
-    <li>All your accounts in one list</li>
-    <li>Transfers between your own accounts kept out of your totals</li>
-    <li>Every bill matched to its own payment</li>
-    <li>A short tour of each page the first time</li>
-    <li>Bank sync from a date you pick</li>
+    <li>Security fixes in the framework under Arca</li>
+    <li>Stricter handling of image files</li>
+    <li>Updated tools for testing every release</li>
   </ul>
   <a class="rm-shipped__link" href="https://github.com/damianeickhoff/Arca/releases/latest">Release notes</a>
 </div>
@@ -81,7 +79,7 @@ tableOfContents: false
   <span class="rm-area rm-area--ai">AI</span>
   <h3>AI picks become rules</h3>
   <p>File a merchant with the AI's suggestion and Arca offers the rule straight away, so next month it's sorted without asking again.</p>
-  <p class="rm-meta">In progress · Oct 2026</p>
+  <p class="rm-meta">In progress · Dec 2026</p>
 </div>
 
 </section>

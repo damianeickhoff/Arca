@@ -4,6 +4,20 @@ Every release of Arca, newest first. The same notes are on the GitHub releases p
 and in the app under Settings › About. Format: `## version — date`, one line with the
 release title, an intro paragraph, then `###` sections with bullets.
 
+## 1.9.1 — 2026-12-14
+Security updates
+
+Arca 1.9.1 brings the framework under Arca up to date with its latest security fixes. Nothing changes in how the app looks or works.
+
+### 🔒 Security and data
+- Next.js, the framework under Arca, moved from 16.4.2 to 16.4.6. That closes seven medium advisories. One of them is in a part every Arca install has: the image optimizer could be made to process SVG files it should refuse. The other six are in features Arca doesn't use.
+- The tools that test and check Arca are updated too, which closes three critical advisories. They were never part of the image, so your install was not affected.
+
+### 🐳 Installing and updating
+Image: `damianeickhoff/arca:latest` (also `1.9.1`) on Docker Hub, mirrored to `ghcr.io/damianeickhoff/arca`. On Unraid, **Check for updates** in the Docker tab. No new tables or columns in this release.
+
+As always: Arca backs the database up before the first start on a new version.
+
 ## 1.9.0 — 2026-11-25
 Your own accounts, honest totals and page tours
 
